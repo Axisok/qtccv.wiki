@@ -1,0 +1,1 @@
+In case you're confused about how to use the scripts and how they work, hopefully this can help you.

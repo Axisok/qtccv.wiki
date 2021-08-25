@@ -7,13 +7,13 @@ Resize the video to a resolution that will fit a screen on ComputerCraft, the ea
 As an example, if I used the `lua` command and executed `term.getSize()` it would give me two numbers: 51 and 19 (depends a lot though). I multiply the 51 by 2 to get 102 and the 19 by 3 to get 57, since 57 is odd I use 58 instead. So I need to resize it to 102x58 to fill this screen completely.
 
 ## Encoding
-To encode a video, go in the encode folder, with the encoder file, and execute `encoder.py -c quadtree -i <your video file> -o <name of the converted file>`. Right now the decoder assumes the file is named with the extension .qtv, so please use that until I implement having audio in the same file. The video will show a few stats, including an estimate of when it'll finish and how hard it's being compressed.
+To encode a video, go in the encode folder, with the encoder file, and execute `encoder.py -c quadtree -i <your video file> -o <name of the converted file>`. The script will show a few stats about the compression, including an estimate of when it'll finish and how hard it's being compressed.
 
 ## Playing the video
 Find a way to get the file on your computer, make sure it's not being changed in the process since any small mistakes will be very noticeable, removing a single bit would make the entire video completely unrecognizable.
 
-After that, you can run `videoplayer <video file>`. Right now you must not specify the .qtv extension when playing videos, this is a temporary solution for audio and will be replaced by a real solution later.
+After that, you can run `videoplayer <video file>`. You can also include the argument "loop" (e.g. `videoplayer badapple loop` or `videoplayer loop badapple`), which will loop the video forever. One important thing to remember is that if the video given doesn't have an extension it'll be assumed to be ".qtv".
 
-There's no API to decode the video right now, so decoding the video from Lua is not possible yet unless you're willing to open the code yourself and copy the relevant parts. This will also be replaced by an actual solution later.
+There's no API to decode the video right now, so decoding the video from Lua is not possible yet unless you're willing to open the code yourself and copy the relevant parts. This will be replaced by an actual solution later.
 
 Also, it's worth mentioning that you can change the color palette of any monitor to change the two colors of the video.
